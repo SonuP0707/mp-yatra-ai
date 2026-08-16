@@ -1,0 +1,32 @@
+[
+    {
+        "from": "Bhopal",
+        "to": "Ujjain",
+        "distance_km": 190
+    },
+    {
+        "from": "Bhopal",
+        "to": "Indore",
+        "distance_km": 195
+    },
+    {
+        "from": "Bhopal",
+        "to": "Sanchi",
+        "distance_km": 50
+    },
+    {
+        "from": "Bhopal",
+        "to": "Pachmarhi",
+        "distance_km": 195
+    },
+    {
+        "from": "Indore",
+        "to": "Ujjain",
+        "distance_km": 55
+    },
+    {
+        "from": "Indore",
+        "to": "Mandu",
+        "distance_km": 95
+    }
+]
