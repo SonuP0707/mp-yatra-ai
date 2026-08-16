@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Upper Lake",
+        "city": "Bhopal",
+        "category": "Nature"
+    },
+    {
+        "name": "Mahakaleshwar Temple",
+        "city": "Ujjain",
+        "category": "Spiritual"
+    },
+    {
+        "name": "Khajuraho Temples",
+        "city": "Khajuraho",
+        "category": "Heritage"
+    },
+    {
+        "name": "Gwalior Fort",
+        "city": "Gwalior",
+        "category": "Heritage"
+    },
+    {
+        "name": "Bhedaghat",
+        "city": "Jabalpur",
+        "category": "Nature"
+    }
+]
