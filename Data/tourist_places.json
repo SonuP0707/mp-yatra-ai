@@ -2,26 +2,73 @@
     {
         "name": "Upper Lake",
         "city": "Bhopal",
-        "category": "Nature"
+        "category": "Nature",
+        "description": "Beautiful lake and one of the most popular attractions of Bhopal."
     },
     {
         "name": "Mahakaleshwar Temple",
         "city": "Ujjain",
-        "category": "Spiritual"
+        "category": "Spiritual",
+        "description": "One of the most famous Jyotirlinga temples in India."
     },
     {
         "name": "Khajuraho Temples",
         "city": "Khajuraho",
-        "category": "Heritage"
+        "category": "Heritage",
+        "description": "World-famous temples known for their magnificent architecture."
     },
     {
         "name": "Gwalior Fort",
         "city": "Gwalior",
-        "category": "Heritage"
+        "category": "Heritage",
+        "description": "Historic hill fort with impressive architecture and history."
     },
     {
         "name": "Bhedaghat",
         "city": "Jabalpur",
-        "category": "Nature"
+        "category": "Nature",
+        "description": "Famous for marble rocks and the Narmada River."
+    },
+    {
+        "name": "Pachmarhi",
+        "city": "Pachmarhi",
+        "category": "Nature",
+        "description": "Popular hill station surrounded by beautiful forests and waterfalls."
+    },
+    {
+        "name": "Sanchi Stupa",
+        "city": "Sanchi",
+        "category": "Heritage",
+        "description": "Ancient Buddhist monument and UNESCO World Heritage site."
+    },
+    {
+        "name": "Orchha Fort",
+        "city": "Orchha",
+        "category": "Heritage",
+        "description": "Historic fort complex on the banks of the Betwa River."
+    },
+    {
+        "name": "Mandu",
+        "city": "Mandu",
+        "category": "Heritage",
+        "description": "Historic city famous for forts, palaces and Afghan architecture."
+    },
+    {
+        "name": "Kanha National Park",
+        "city": "Kanha",
+        "category": "Wildlife",
+        "description": "One of India's famous wildlife and tiger reserves."
+    },
+    {
+        "name": "Bandhavgarh National Park",
+        "city": "Bandhavgarh",
+        "category": "Wildlife",
+        "description": "Popular national park known for wildlife and tiger sightings."
+    },
+    {
+        "name": "Pench National Park",
+        "city": "Pench",
+        "category": "Wildlife",
+        "description": "Famous wildlife destination inspired by The Jungle Book."
     }
 ]

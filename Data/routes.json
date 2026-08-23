@@ -1,32 +1,42 @@
 [
     {
         "from": "Bhopal",
-        "to": "Ujjain",
-        "distance_km": 190
+        "to": "Indore"
     },
     {
         "from": "Bhopal",
-        "to": "Indore",
-        "distance_km": 195
+        "to": "Ujjain"
     },
     {
         "from": "Bhopal",
-        "to": "Sanchi",
-        "distance_km": 50
+        "to": "Sanchi"
     },
     {
         "from": "Bhopal",
-        "to": "Pachmarhi",
-        "distance_km": 195
+        "to": "Pachmarhi"
+    },
+    {
+        "from": "Bhopal",
+        "to": "Jabalpur"
+    },
+    {
+        "from": "Bhopal",
+        "to": "Gwalior"
     },
     {
         "from": "Indore",
-        "to": "Ujjain",
-        "distance_km": 55
+        "to": "Ujjain"
     },
     {
         "from": "Indore",
-        "to": "Mandu",
-        "distance_km": 95
+        "to": "Mandu"
+    },
+    {
+        "from": "Gwalior",
+        "to": "Orchha"
+    },
+    {
+        "from": "Khajuraho",
+        "to": "Orchha"
     }
 ]
