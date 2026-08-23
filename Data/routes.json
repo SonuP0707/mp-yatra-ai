@@ -1,0 +1,42 @@
+[
+    {
+        "from": "Bhopal",
+        "to": "Indore"
+    },
+    {
+        "from": "Bhopal",
+        "to": "Ujjain"
+    },
+    {
+        "from": "Bhopal",
+        "to": "Sanchi"
+    },
+    {
+        "from": "Bhopal",
+        "to": "Pachmarhi"
+    },
+    {
+        "from": "Bhopal",
+        "to": "Jabalpur"
+    },
+    {
+        "from": "Bhopal",
+        "to": "Gwalior"
+    },
+    {
+        "from": "Indore",
+        "to": "Ujjain"
+    },
+    {
+        "from": "Indore",
+        "to": "Mandu"
+    },
+    {
+        "from": "Gwalior",
+        "to": "Orchha"
+    },
+    {
+        "from": "Khajuraho",
+        "to": "Orchha"
+    }
+]
