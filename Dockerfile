@@ -11,7 +11,7 @@ COPY . .
 ENV PORT=8080
 EXPOSE 8080
 
-CMD streamlit run app.py \
+CMD streamlit run yatra.py \
     --server.port=$PORT \
     --server.address=0.0.0.0 \
     --server.headless=true \
